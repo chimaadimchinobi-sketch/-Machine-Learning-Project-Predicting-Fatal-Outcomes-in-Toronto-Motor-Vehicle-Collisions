@@ -1,0 +1,3 @@
+Split,Model,Accuracy,Precision (Fatal),Recall (Fatal),F1 (Fatal),ROC-AUC
+70:30,Random Forest,0.894,0.65,0.532,0.585,0.86
+70:30,Random Forest (Tuned),0.883,0.583,0.585,0.584,0.864

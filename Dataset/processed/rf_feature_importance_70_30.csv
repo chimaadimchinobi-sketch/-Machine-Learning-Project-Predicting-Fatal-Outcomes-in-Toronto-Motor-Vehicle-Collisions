@@ -1,0 +1,167 @@
+,0
+has_safety_equipment_used,0.12579132238258636
+has_safety_unknown,0.07933679103184657
+year,0.04842099991433252
+max_age,0.047358043421832564
+mean_age,0.044304040423763076
+latitude,0.04031181296496674
+longitude,0.038810369535061666
+min_age,0.03339025761969309
+hour,0.029014523962314624
+has_condition_unknown,0.028463908914925597
+has_safety_no_equipment_available,0.028102875325559256
+has_safety_helmet,0.01506116507680185
+has_condition_normal,0.014238323542236152
+older_adult,0.011173466537281438
+num_owner,0.010907069034237073
+num_pedestrian,0.010067978968181448
+heavy_truck,0.008856278157739948
+num_driver,0.00852661127042375
+num_passenger,0.008287309574676526
+has_vehicle_commercial_vehicle,0.007961447929884933
+impactype_Pedestrian Collision (internal code),0.007501604317865217
+has_manoeuvre_turning,0.007420879079985288
+has_action_speed_related,0.007285464387667771
+distracted,0.007171207469816467
+num_other,0.006985125942710331
+has_action_proper,0.006922841226123117
+has_vehicle_passenger_vehicle,0.006751494165714285
+aggressive,0.006690143195384866
+has_ped_action_other_crossing,0.006524945650986307
+location_type_Intersection,0.006437282084195993
+light_condition_Dark,0.006384775558341784
+light_condition_Daylight,0.0063693950234987836
+has_action_failure_to_yield,0.006337856505136133
+road_category_Major Arterial,0.006105235054034048
+has_manoeuvre_going_ahead,0.006047686988081486
+traffic_control_type_No Control,0.005989708951012138
+location_type_Non-Intersection,0.005869561442089413
+traffic_control_type_Signal,0.005837858274774738
+location_type_Unknown,0.005786572239939047
+has_manoeuvre_unknown,0.005463567805080381
+num_cyclist,0.005153896917813469
+day_of_week_Friday,0.0048882335763606325
+impactype_SMV Other,0.004845019503579002
+num_motorcyclist,0.004807279624093374
+day_of_week_Wednesday,0.004762412981803438
+has_condition_alcohol_related,0.004758935473014635
+day_of_week_Saturday,0.0046661800887202246
+road_category_Minor Arterial,0.004606507613529681
+artificial_lighting_Yes,0.004383955515314893
+day_of_week_Tuesday,0.004303156887596674
+day_of_week_Monday,0.004140542866807517
+day_of_week_Sunday,0.003966296878559508
+road_surface_Dry,0.00393504185462678
+artificial_lighting_No,0.003925182434459888
+has_action_loss_of_control,0.0038323981477721343
+road_surface_Wet,0.0038086050134532477
+impactype_Cyclist Collision (internal code),0.0036806901377764837
+month_9,0.003662256840430286
+month_7,0.0036530893396002693
+has_action_improper_manoeuvre,0.0035644930658709764
+month_11,0.003407376568346885
+has_ped_action_crossing_with_right_of_way,0.0033668648466574184
+day_of_week_Thursday,0.0033662872371630135
+weather_condition_Clear,0.0033613515156478836
+has_action_following_too_closely,0.0033114981898129674
+school_child,0.0032876132646272862
+month_10,0.0032765226130773853
+month_6,0.003214593511716224
+has_safety_improper_use,0.0031854463018255383
+month_8,0.0031524555138707396
+month_1,0.0031478367666136296
+impactype_Turning Movement,0.002880718286733781
+weather_condition_Rain,0.0028779729214500555
+month_4,0.0027813629969025136
+has_manoeuvre_stopping,0.002734657850530879
+traffic_control_type_Sign,0.0025793683333507613
+wardname_Parkdale-High Park (4),0.00257255972330869
+month_5,0.002540242192914724
+has_ped_action_crossing_without_right_of_way,0.002531368512312331
+has_action_other,0.002434723697965604
+impactype_Rear End,0.002432702104458792
+wardname_Scarborough-Rouge Park (25),0.0023785223300265886
+month_3,0.0023665326006732748
+month_12,0.0023054930913049194
+road_category_Collector,0.0022814119697896398
+wardname_Scarborough Southwest (20),0.0021579759329228326
+wardname_Davenport (9),0.002109940896042675
+has_action_traffic_violation,0.0021013106761518
+location_type_Private Access,0.0019484225454864871
+red_light,0.0019107707764030298
+wardname_Spadina-Fort York (10),0.001904413744536421
+month_2,0.0018940423139058636
+wardname_Toronto Centre (13),0.0018775357723355734
+wardname_Scarborough Centre (21),0.0018392947391026964
+wardname_York South-Weston (5),0.0018079157447609244
+wardname_Humber River-Black Creek (7),0.0017732263296637994
+has_condition_medical_condition,0.0017635293754583166
+has_vehicle_public_transit,0.0017502113485059144
+road_category_Local,0.0017252286333710358
+wardname_Toronto-Danforth (14),0.0017183618306586155
+wardname_Scarborough-Agincourt (22),0.0016794901964941515
+wardname_University-Rosedale (11),0.0016439507734238397
+has_action_unknown,0.0016372833044395853
+has_ped_action_entering_roadway,0.0016179011835214553
+has_safety_airbag_deployed,0.0015875045617476514
+wardname_Beaches-East York (19),0.0015339076441354472
+wardname_York Centre (6),0.0014999714529260518
+has_condition_other,0.0014970750473058802
+wardname_Etobicoke North (1),0.0014925078770527355
+impactype_Angle,0.0014654128092223598
+has_ped_action_other,0.001453227955596933
+has_manoeuvre_lane_movement,0.0014484081664501442
+wardname_Scarborough-Guildwood (24),0.0013221726124839634
+has_ped_action_unknown,0.0013215316113192835
+impactype_Approaching Head On,0.0013130784256217404
+wardname_Etobicoke Centre (2),0.001306551976814539
+wardname_Scarborough North (23),0.0012691871867102549
+wardname_Etobicoke-Lakeshore (3),0.0012534531565392929
+wardname_Willowdale (18),0.0012187501502721
+has_ped_action_sidewalk_or_shoulder,0.0012047340039699026
+has_manoeuvre_other,0.0010786268651332305
+wardname_Eglinton-Lawrence (8),0.0010310028981448693
+traffic_control_type_Unknown,0.0010267596443799215
+wardname_Don Valley East (16),0.0010119311177628893
+wardname_Don Valley West (15),0.0009981027710878432
+impactype_Sideswipe,0.0009436069382916957
+light_condition_Dusk,0.0009115947150382389
+impactype_Reversing,0.0008937866933808552
+has_manoeuvre_stationary,0.0008482566110441566
+wardname_Don Valley North (17),0.0008446250833838956
+impactype_SMV Unattended Vehicle,0.0007967133748315783
+traffic_control_type_Other Control,0.0007935498667863018
+wardname_Toronto-St. Paul's (12),0.0007094000163298088
+has_manoeuvre_reversing,0.0006958783489028777
+weather_condition_Winter Weather,0.000629600162256691
+has_vehicle_unknown,0.0003937698448412047
+light_condition_Dawn,0.00038155371451282106
+road_category_Expressway,0.00037258602390275944
+has_manoeuvre_shoulder_movement,0.00036647910634892897
+has_condition_fatigue,0.0003624757731808845
+impactype_Other,0.000317171485144838
+has_ped_action_walking_on_roadway,0.0003115587582939752
+weather_condition_Other,0.00023971004814997375
+has_condition_drug_related,0.00021106619595024097
+road_surface_Snow,0.00018545394286139825
+road_surface_Other,0.0001780480453186489
+has_ped_action_entering_or_exiting_vehicle,0.00017603056090548464
+road_surface_Ice or Slush,0.00016469683262072842
+has_vehicle_bus,0.00012174376743817981
+location_type_Other Location,0.00010179186446619622
+wardname_Unknown,0.000100574233549819
+impactype_Same Direction,8.483028593655023e-05
+weather_condition_Reduced Visibility,8.128633499083011e-05
+road_category_Ramp,7.501860403545367e-05
+traffic_control_type_Human Control,5.0277928821029475e-05
+has_vehicle_emergency_vehicle,2.5914456342918328e-05
+has_vehicle_micromobility,2.402866638164364e-05
+road_category_Laneway,1.7440564256158357e-05
+num_other_micromobility,7.318446593577128e-06
+has_vehicle_other,0.0
+has_condition_aggression,0.0
+traffic_control_type_Other,0.0
+impactype_Opposite Direction,0.0
+road_category_Other,0.0
+artificial_lighting_Unknown,0.0
+light_condition_Other,0.0

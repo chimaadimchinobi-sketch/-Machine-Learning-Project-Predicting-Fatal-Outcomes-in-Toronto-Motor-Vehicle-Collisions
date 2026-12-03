@@ -1,0 +1,5 @@
+Split,Model,Accuracy,Precision (Fatal),Recall (Fatal),F1 (Fatal),ROC-AUC
+70:30,Logistic Regression,0.785,0.375,0.788,0.508,0.857
+70:30,Decision Tree,0.849,0.463,0.468,0.466,0.689
+70:30,Random Forest,0.894,0.65,0.532,0.585,0.86
+70:30,Neural Network,0.887,0.642,0.452,0.531,0.855
